@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: 'Kumbh Sans';
+    src: url("fonts/Kumbh-Sans/KumbhSans-VariableFont_YOPQ_wght.woff2") format('woff2');
+    font-style: normal;
+    font-display: swap;
+}
+
+
+
+@theme {
+    /* Colors */
+
+    --color-White : #fff;
+    --color-Gray-500  : #6b7082;
+    --color-Gray-100  : #e8e9ec;
+    
+    --color-Blue-600  : #19a1ae;
+    --color-Blue-400  :  #41cbd3;
+
+    --color-Navy-950  : #2e3349;
+
+    --color-gradient-1-start   :  #53ffee;
+    --color-gradient-1-end     :  #0989b4;
+    
+    /* Background Image */
+
+    --background-image-pattern-top-bottom : 
+    url("../images/bg-pattern-top.svg"),
+    url("../images/bg-pattern-bottom.svg");
+
+    --background-position-pattern-top-bottom :
+    bottom 300px right 400px,
+    top 300px left 400px;
+
+    --background-position-pattern-top-bottom-desktop :
+    bottom 300px left -120px,
+    top 360px right -120px;
+
+
+
+    /* Gradient */
+
+    --gradient-1   : linear-gradient(to bottom, var(--color-gradient-1-start), var(--color-gradient-1-end));
+
+
+    /* Typography */
+
+    --font-primary: "Kumbh Sans", serif;
+
+}
+
+@utility bg-gradient-1 {
+  background-image: var(--gradient-1);
+}
